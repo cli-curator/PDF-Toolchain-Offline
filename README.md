@@ -127,7 +127,7 @@ pdfa convert 输入.pdf 输出.pdf -f 2b  # 转换 + 自动复验
 
 - **Linux x86_64**（其他平台需替换运行时和 wheel，本仓库不提供）
 - glibc ≥ 2.28（Ubuntu 20.04+ / Debian 11+ / RHEL 8+ 都满足）
-- 磁盘：三个包合计约 320MB，装完约占 1.3GB
+- 磁盘：三个包合计约 315MB，装完约占 730MB
 - Ghostscript（仅转换功能需要）
 
 ## 仓库结构
