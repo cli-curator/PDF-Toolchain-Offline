@@ -1,3 +1,5 @@
+> ⚠️ **本仓库已弃用并归档。** 内容已完整迁移到 [`pdfa-offline-kit`](https://github.com/haogepan1-netizen/pdfa-offline-kit)，请到新仓库下载。此仓库与 `PDF-Toolchain`（DeepSeek Harness 插件）无关，建立时命名过近造成混淆。
+
 # PDF Toolchain · Offline Bundles
 
 **三个离线包，把一台干净的 Linux x86_64 变成能干活的 PDF 工作站。**
